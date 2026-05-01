@@ -13,7 +13,6 @@ import {
   ClipboardList,
 } from "lucide-react";
 
-// Importing the service we configured
 import { getTopicSummary } from "../services/llmService";
 
 const fadeUp = {
